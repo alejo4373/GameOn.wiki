@@ -4,4 +4,4 @@ Here I will explain the architecture as well as some design decisions of **GameO
 
 ## Menu
 
-* [Web App Endpoints](web-app-endpoints)
+* [Web App Endpoints](Web App Endpoints)
